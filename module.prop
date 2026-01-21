@@ -1,0 +1,6 @@
+id=MIUI_Optimization
+name=MIUI优化
+version=38
+versionCode=38
+author=SutoLiu
+description=修改温控(含MIUI云控)，实现亮屏满血快充与处理器满血运行。解除游戏锁帧率，解除发热强制降亮度。提高处理器温度墙。开机清理部分不重要的系统进程以降低RAM占用。通电时拉满处理器性能释放并关闭LPM，断电自动复原

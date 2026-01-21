@@ -1,0 +1,4 @@
+# 运行SutoLiu.sh扩展脚本
+sutoliu.extension=Y
+# 通电性能增强功能（Y表示启用）
+sutoliu.powered_on_performance_enhancements=Y
